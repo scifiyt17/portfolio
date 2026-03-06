@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya | Gaming & Entertainment Video Editor</title>
+
+<style>
+:root{
+--bg:#0e0f14;
+--card:#161821;
+--accent:#7c5cff; /* opposite of orange DP */
+--accent-soft:#7c5cff33;
+--text:#ffffff;
+--muted:#9aa0a6;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Inter, Arial, Helvetica, sans-serif;
+background:var(--bg);
+color:var(--text);
+}
+
+.container{
+max-width:960px;
+margin:auto;
+padding:28px 20px 60px;
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+gap:26px;
+margin-bottom:60px;
+flex-wrap:wrap;
+}
+
+.hero img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid var(--accent-soft);
+}
+
+.hero-text{
+flex:1;
+min-width:220px;
+}
+
+.hero-text h1{
+font-size:clamp(46px,6vw,60px);
+margin:0;
+line-height:1.05;
+letter-spacing:-1px;
+}
+
+.hero-text h2{
+margin-top:6px;
+font-size:clamp(22px,3vw,28px);
+font-weight:500;
+color:var(--muted);
+}
+
+.section-title{
+font-size:22px;
+margin:36px 0 14px;
+color:var(--muted);
+letter-spacing:0.3px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:14px;
+}
+
+.card{
+background:var(--card);
+padding:12px;
+border-radius:10px;
+transition:transform .18s ease, box-shadow .18s ease;
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 18px #00000055;
+}
+
+.current{
+border:1px solid var(--accent);
+box-shadow:0 0 0 1px var(--accent-soft) inset;
+}
+
+.video-wrapper{
+position:relative;
+aspect-ratio:9/16;
+width:100%;
+max-height:480px;
+overflow:hidden;
+border-radius:8px;
+background:#000;
+}
+
+.video-wrapper iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:none;
+}
+
+.card p{
+margin:8px 2px 2px;
+font-size:13px;
+color:var(--muted);
+}
+
+.highlight{
+color:var(--accent);
+font-weight:600;
+}
+
+.contact{
+text-align:center;
+margin-top:60px;
+position:relative;
+}
+
+.contact-main{
+display:inline-block;
+padding:14px 30px;
+background:#7c6cff;
+color:white;
+border-radius:14px;
+font-weight:600;
+cursor:pointer;
+transition:all .45s cubic-bezier(.22,1,.36,1);
+backdrop-filter:blur(6px);
+}
+
+.contact-options{
+display:flex;
+gap:16px;
+justify-content:center;
+margin-top:20px;
+opacity:0;
+transform:scale(.7) translateY(-10px);
+pointer-events:none;
+transition:all .55s cubic-bezier(.22,1,.36,1);
+}
+
+.contact.open .contact-options{
+opacity:1;
+transform:scale(1) translateY(0);
+pointer-events:auto;
+}
+
+.contact-btn{
+width:58px;
+height:58px;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:rgba(255,255,255,0.10);
+backdrop-filter:blur(14px);
+border:1px solid rgba(255,255,255,0.20);
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+transition:all .45s cubic-bezier(.22,1,.36,1);
+}
+
+.contact-btn:hover{
+transform:translateY(-4px) scale(1.08);
+background:rgba(255,255,255,0.18);
+}
+
+.contact-btn img{
+width:26px;
+height:26px;
+object-fit:contain;
+}
+
+.contact a{
+display:inline-block;
+padding:12px 22px;
+background:var(--accent);
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+.contact a:hover{
+opacity:.9;
+}
+
+/* MOBILE */
+@media(max-width:640px){
+
+.hero{
+text-align:center;
+justify-content:center;
+}
+
+.hero-text{
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+
+<img src="https://drive.google.com/thumbnail?id=1pc6pbwNVmoiH-fHpUJNQU44XQzvg6qOa&sz=w400" alt="Aditya Profile">
+
+<div class="hero-text">
+<h1>Aditya</h1>
+<h2>Gaming & Entertainment Video Editor</h2>
+</div>
+
+</div>
+
+
+<!-- CURRENT EDIT (BEST) -->
+<h2 class="section-title">Current Editing Standard</h2>
+
+<div class="card current">
+
+<div class="video-wrapper">
+<iframe loading="lazy" allowfullscreen src="https://drive.google.com/file/d/1Ba9z-6rEJKYYgeS51DtFECyAAG9AKix5/preview"></iframe>
+</div>
+
+<p><span class="highlight">Visual Attention Anchoring</span> → stronger viewer retention</p>
+
+</div>
+
+
+<!-- PAST EDITS -->
+<h2 class="section-title">Past Editing Phase</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="video-wrapper">
+<iframe loading="lazy" allowfullscreen src="https://drive.google.com/file/d/1AdX-wS4z4DscIZ5rJTpbFnXjGZBizQ2w/preview"></iframe>
+</div>
+
+<p><span class="highlight">Editing Starting Point</span> — first steps into pacing and storytelling</p>
+
+</div>
+
+<div class="card">
+
+<div class="video-wrapper">
+<iframe loading="lazy" allowfullscreen src="https://drive.google.com/file/d/1ewo728NM1SBMBDg_zjIU-kEn_DSAsVjk/preview"></iframe>
+</div>
+
+<p><span class="highlight">Concept → Structured Edit</span> transition</p>
+
+</div>
+
+<div class="card">
+
+<div class="video-wrapper">
+<iframe loading="lazy" allowfullscreen src="https://drive.google.com/file/d/1CduwKQFBY1VlbzYHgC2kt8QpElUViXUq/preview"></iframe>
+</div>
+
+<p><span class="highlight">Reduced meme density</span> for improved retention</p>
+
+</div>
+
+</div>
+
+
+<!-- ABOUT / DETAILS -->
+<h2 class="section-title">Editing Approach</h2>
+
+<div class="grid">
+
+<div class="card">
+<p><span class="highlight">Primary Focus</span></p>
+<p>Short‑form gaming and entertainment content designed for strong viewer retention and fast pacing.</p>
+</div>
+
+<div class="card">
+<p><span class="highlight">Editing Skills</span></p>
+<p>Fast‑paced cuts • Beat sync • Subtitles & captions • Gaming highlight edits • Context‑driven minimal graphics</p>
+</div>
+
+<div class="card">
+<p><span class="highlight">How I Edit</span></p>
+<p>Remove filler → highlight key moments → add subtitles for retention → match music & SFX to emotion → maintain pacing.</p>
+</div>
+
+<div class="card">
+<p><span class="highlight">Workflow</span></p>
+<p>Storyboard idea → structured cuts → select music based on mood → review the video from an audience perspective.</p>
+</div>
+
+<div class="card">
+<p><span class="highlight">Software</span></p>
+<p>Adobe Premiere Pro (cuts, pacing, timing, effects)</p>
+</div>
+
+<div class="card">
+<p><span class="highlight">Niche</span></p>
+<p>Gaming videos • Stream highlights • Entertainment content</p>
+</div>
+
+</div>
+
+
+<div class="contact" id="contactBox">
+
+<div class="contact-main" onclick="toggleContact()">Contact Me</div>
+
+<div class="contact-options">
+
+<a class="contact-btn" href="https://instagram.com/adixedge" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram">
+</a>
+
+<a class="contact-btn" href="mailto:scifiadityayt@gmail.com">
+<img src="https://static.vecteezy.com/system/resources/previews/022/613/021/original/google-mail-gmail-icon-logo-symbol-free-png.png" alt="Gmail">
+</a>
+
+<a class="contact-btn" href="https://discord.com/users/adixedge" target="_blank">
+<img src="https://www.flaticon.com/free-icon/discord_3670157" alt="Discord">
+</a>
+
+</div>
+
+</div>
+
+<script>
+function toggleContact(){
+const box=document.getElementById('contactBox');
+box.classList.toggle('open');
+}
+</script>
+
+</div>
+
+</body>
+</html>
